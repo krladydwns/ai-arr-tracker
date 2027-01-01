@@ -45,5 +45,6 @@ month,total_labs_usd_b,total_with_google_est_usd_b,anthropic_usd_b,openai_usd_b,
 2026-07,102.9978,112.1978,65.0,34.1995,9.2,0.5,0.7953,0.24,0.45,0.5477,1.2653,37.0,reported,interp,carry,carry,interp,carry,reported,interp,interp,carry
 2026-08,114.8498,124.0498,69.9472,40.0,9.2,0.5,0.8918,0.24,0.6708,1.0,1.6,37.0,interp,reported,carry,carry,interp,carry,interp,reported,reported,carry
 2026-09,130.611,139.811,75.271,50.0,9.2,0.5,1.0,0.24,1.0,1.0,1.6,37.0,interp,reported,carry,carry,reported,carry,reported,carry,carry,carry
-2026-10,136.34,145.54,81.0,50.0,9.2,0.5,1.0,0.24,1.0,1.0,1.6,37.0,reported,carry,carry,carry,carry,carry,carry,carry,carry,carry
-2026-11,136.34,145.54,81.0,50.0,9.2,0.5,1.0,0.24,1.0,1.0,1.6,37.0,carry,carry,carry,carry,carry,carry,carry,carry,carry,carry
+2026-10,136.34,145.54,81.0,50.0,9.2,0.5,1.0,0.24,1.0,1.0,1.6,37.0,reported,interp,carry,carry,carry,carry,carry,carry,carry,carry
+2026-11,136.34,145.54,81.0,50.0,9.2,0.5,1.0,0.24,1.0,1.0,1.6,37.0,carry,reported,carry,carry,carry,carry,carry,carry,carry,carry
+2026-12,136.34,145.54,81.0,50.0,9.2,0.5,1.0,0.24,1.0,1.0,1.6,37.0,carry,carry,carry,carry,carry,carry,carry,carry,carry,carry
